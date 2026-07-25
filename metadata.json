@@ -1,0 +1,8 @@
+{
+  "name": "Remix: TasteTrail Cafe Website",
+  "description": "A responsive cafe platform featuring menus, reservations via local storage, dark mode, and gallery using vanilla web technologies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
